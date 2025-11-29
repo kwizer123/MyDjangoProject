@@ -1,0 +1,2 @@
+# MyDjangoProject
+Django project
